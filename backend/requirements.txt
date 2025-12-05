@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+fer
+tensorflow
+opencv-python
+pillow
+numpy
+deepface
+tf-keras

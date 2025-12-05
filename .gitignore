@@ -1,0 +1,20 @@
+# .gitignore
+
+# Dependencies (Upload korbo na)
+node_modules/
+backend/venv/
+backend/.venv/
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Build files
+frontend/build/
+frontend/dist/
+
+# System files
+.DS_Store
